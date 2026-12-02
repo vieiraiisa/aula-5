@@ -1,0 +1,18 @@
+programa
+{
+    funcao inicio()
+    {
+        cadeia sensor
+        real fahrenheit, celsius
+        
+           escreva("Digite o nome do sensor: ")
+          leia(sensor)
+          escreva("Digite o Temperatura em celsius: ")
+          leia (celsius)
+        
+            fahrenheit = celsius * 9 / 5 + 32
+
+            escreva(celsius, " C = ", fahrenheit, " F\n")
+        }
+    }
+
